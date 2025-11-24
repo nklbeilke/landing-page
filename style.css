@@ -1,0 +1,41 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk39ojAz3DNZD9XSVeEJODMyYm8s9i6eTxQd1ZO2ANxmWI_2RtpMyY6NNMcICyA5uRtcy99DA10ty8wQQ-TFMZ3EBsu3EbcI4EpVwN81g&s'); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed;
+    color: #005f5f;
+    line-height: 1.8;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background-color: #3D85C6;
+    color: white;
+    padding: 20px;
+    font-size: 0.5rem;
+}
+
+nav {
+    background-color: #2E6DA4;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #008888;
+    border-radius: 5px;
+}
+
+
